@@ -141,6 +141,11 @@ On successful token refresh, the backend returns a new access token.
 
 ---
 
+### 1.3. Logout All
+
+- **Endpoint:** `/api/logout-all/`
+- **HTTP Method:** `POST`
+
 
 
 
