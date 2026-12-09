@@ -138,3 +138,9 @@ On successful token refresh, the backend returns a new access token.
 | Field | Type | Description |
 |---|---|---|
 | `access` | String | New JWT access token. |
+
+---
+
+
+
+
