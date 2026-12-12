@@ -12,6 +12,6 @@ urlpatterns = [
     path("auth/", AuthView.as_view(), name="auth"),
     path("auth/verify/", AuthVerifyRequestView.as_view(), name="auth-verify"),
     path("profile/", ProfileView.as_view(), name="profile"),
-    path("logout-all/", LogoutAllView.as_view(), name="logout"),
+    path("logout-all/", LogoutAllView.as_view(), name="logout-all"),
     path("refresh/", RefreshTokenView.as_view(), name="refresh-token"),
 ]

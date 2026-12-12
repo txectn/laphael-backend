@@ -146,6 +146,16 @@ On successful token refresh, the backend returns a new access token.
 - **Endpoint:** `/api/logout-all/`
 - **HTTP Method:** `POST`
 
+#### Request Data Format
+
+**Headers:**
+
+```http
+Authorization: Bearer <access_token>
+Content-Type: application/json
+
+
+
 
 
 
