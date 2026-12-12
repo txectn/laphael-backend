@@ -134,7 +134,6 @@ On successful token refresh, the backend returns a new access token.
 ```
 
 #### Response Fields
-
 | Field | Type | Description |
 |---|---|---|
 | `access` | String | New JWT access token. |
@@ -153,9 +152,3 @@ On successful token refresh, the backend returns a new access token.
 ```http
 Authorization: Bearer <access_token>
 Content-Type: application/json
-
-
-
-
-
-
